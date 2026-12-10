@@ -1,0 +1,14 @@
+{
+  "rules": [
+    {
+      "name": "docs-and-ledger-consistency",
+      "globs": ["docs/**/*.md", "chapters/**/*.md"],
+      "exclude_globs": ["docs/drafts/**"],
+      "reviewer": "agy",
+      "model": "gemini-4-neon-high",
+      "context_files": ["docs/STATE_LEDGER.md"],
+      "timeout_sec": 180,
+      "prompt": "Cross-check the staged document against docs/STATE_LEDGER.md for timeline contradictions, arithmetic mismatches, broken cross-references, and unverified claims. Reject ONLY on factual or numerical inconsistencies."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "name": "python-core-review",
+      "globs": ["src/**/*.py"],
+      "exclude_globs": ["**/*_test.py", "**/test_*.py"],
+      "static_check": ["{python}", "-m", "py_compile", "{staged_file}"],
+      "reviewer": "claude",
+      "timeout_sec": 180,
+      "prompt": "Audit the staged Python code for correctness bugs, auth/tenant-isolation regressions, unhandled error paths, and broken invariants. Ignore pure style preferences. Reject ONLY for concrete bugs or security flaws."
+    },
+    {
+      "name": "ts-core-review",
+      "globs": ["src/**/*.ts", "src/**/*.tsx"],
+      "exclude_globs": ["**/*.test.ts", "**/*.spec.ts"],
+      "reviewer": "claude",
+      "timeout_sec": 180,
+      "prompt": "Audit the staged TypeScript code for async race conditions, type-assertion hazards, authz gaps, and broken edge cases. Reject ONLY for concrete bugs or security flaws."
+    }
+  ]
+}

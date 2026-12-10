@@ -1,0 +1,2 @@
+# Enforce LF line endings across macOS/Linux/Windows so Git Bash hooks never fail on CR (\r)
+* text=auto eol=lf
