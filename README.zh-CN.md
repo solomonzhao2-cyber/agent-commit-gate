@@ -79,10 +79,10 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## 相关开源工具（Related Tools）
+## 研发全链路配套工具（Related Tools）
 
-- **[`cross-platform-delivery-skill`](https://github.com/solomonzhao2-cyber/cross-platform-delivery-skill)** — 专治“Mac 开发好好的、发给国内非技术 Windows 用户就翻车”的跨平台交付规范 Skill 与 ZIP 字节级头校验器。
-- **[`llm-audit-reality-check`](https://github.com/solomonzhao2-cyber/llm-audit-reality-check)** — 12 个成熟赏金仓库静态审计 `0` 赏金真实漏斗复盘 + 不可信仓库零网络物理隔离审计脚手架。
+- **安全审计阶段 → [`llm-audit-reality-check`](https://github.com/solomonzhao2-cyber/llm-audit-reality-check)**：日常提交守住基线后，使用不可信仓库零网络隔离底座与四字段威胁模型门禁做深度源码安全复核（附 12 个赏金仓库 `0` 赏金实测漏斗复盘）。
+- **打包交付阶段 → [`cross-platform-delivery-skill`](https://github.com/solomonzhao2-cyber/cross-platform-delivery-skill)**：把本地 Python/AI 工具从 Mac 交付给国内非技术 Windows 用户时，通过三道关卡与 ZIP 字节头校验拦截乱码、微信改名与杀软误杀。
 
 ## License
 

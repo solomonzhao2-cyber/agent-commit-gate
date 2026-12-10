@@ -120,10 +120,10 @@ python3 -m unittest discover -s tests -v
 
 ---
 
-## Related Tools
+## Related Engineering Lifecycle Tools
 
-- **[`cross-platform-delivery-skill`](https://github.com/solomonzhao2-cyber/cross-platform-delivery-skill)** — Agent skill + byte-level ZIP verifier for shipping zero-setup local apps from macOS to non-technical Windows users without encoding, WeChat, or AV pitfalls.
-- **[`llm-audit-reality-check`](https://github.com/solomonzhao2-cyber/llm-audit-reality-check)** — Empirical funnel across 12 bounty repositories (`0` bounties) + air-gapped untrusted-repo isolation harness for defensive source-code auditing.
+- **Audit Phase → [`llm-audit-reality-check`](https://github.com/solomonzhao2-cyber/llm-audit-reality-check)** — Once daily commits are gated, run defensive multi-model source audits inside an air-gapped untrusted-repo harness (with an empirical 12-repo funnel showing why static scanners need human Oracles).
+- **Delivery Phase → [`cross-platform-delivery-skill`](https://github.com/solomonzhao2-cyber/cross-platform-delivery-skill)** — When shipping local Python/AI tools from macOS to non-technical Windows users, enforce `.bat` encoding, portable runtime isolation, and byte-level ZIP header verification.
 
 ## License
 
